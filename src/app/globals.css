@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F4;
+    color: #0F2A24;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Custom editorial range slider */
+input[type="range"].ditto-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].ditto-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #0F2A24;
+  border: 3px solid #FAF8F4;
+  box-shadow: 0 2px 8px rgba(15, 42, 36, 0.25), 0 0 0 1px rgba(200, 150, 62, 0.55);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"].ditto-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  box-shadow: 0 3px 12px rgba(15, 42, 36, 0.3), 0 0 0 2px #C8963E;
+}
+
+input[type="range"].ditto-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #0F2A24;
+  border: 3px solid #FAF8F4;
+  box-shadow: 0 2px 8px rgba(15, 42, 36, 0.25), 0 0 0 1px rgba(200, 150, 62, 0.55);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
